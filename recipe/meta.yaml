@@ -3,7 +3,7 @@
 
 package:
   name: r-lognormreg
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 375ed02f681cffedcd3377748847b814e481e71b1027be758817edf0bda96553
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
